@@ -1,0 +1,6 @@
+{
+  "name": "ClassRescue",
+  "description": "An instant college timetable disruption resolver with clash-free backtracking, transparent explanations, and student WhatsApp notices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

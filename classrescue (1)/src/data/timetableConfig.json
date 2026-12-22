@@ -1,0 +1,64 @@
+{
+  "college": "JSPM's RSCOE, Pune",
+  "department": "Dept. of Computer Engineering",
+  "event": "AIgnite 2026 · ACES",
+  "dayLabel": "Tuesday",
+  "slots": [
+    { "id": 10, "label": "10-11", "startDisplay": "10:00", "meridiem": "AM", "endDisplay": "11:00 AM" },
+    { "id": 11, "label": "11-12", "startDisplay": "11:00", "meridiem": "AM", "endDisplay": "12:00 PM" },
+    { "id": 12, "label": "12-1", "startDisplay": "12:00", "meridiem": "PM", "endDisplay": "1:00 PM" }
+  ],
+  "teachers": ["Patil", "Kulkarni", "Joshi", "Deshmukh"],
+  "rooms": {
+    "301": { "isLab": false, "label": "Room 301" },
+    "302": { "isLab": false, "label": "Room 302" },
+    "303": { "isLab": false, "label": "Room 303" },
+    "Lab 1": { "isLab": true, "label": "Lab 1" },
+    "Lab 2": { "isLab": true, "label": "Lab 2" }
+  },
+  "freePeriods": {
+    "Joshi": { "slots": [10, 11], "label": "10-12" },
+    "Deshmukh": { "slots": [11, 12], "label": "11-1" },
+    "Kulkarni": { "slots": [12], "label": "12-1" },
+    "303": { "slots": [10, 11, 12], "label": "10-1" },
+    "Lab 1": { "slots": [12], "label": "12-1" }
+  },
+  "sessions": [
+    {
+      "id": "s1",
+      "slot": 10,
+      "className": "SY-A",
+      "subject": "DSA",
+      "teacher": "Patil",
+      "room": "301",
+      "isLab": false
+    },
+    {
+      "id": "s2",
+      "slot": 11,
+      "className": "SY-A",
+      "subject": "DBMS Lab",
+      "teacher": "Kulkarni",
+      "room": "Lab 2",
+      "isLab": true
+    },
+    {
+      "id": "s3",
+      "slot": 11,
+      "className": "SY-B",
+      "subject": "DSA",
+      "teacher": "Patil",
+      "room": "302",
+      "isLab": false
+    },
+    {
+      "id": "s4",
+      "slot": 12,
+      "className": "SY-B",
+      "subject": "Maths",
+      "teacher": "Joshi",
+      "room": "302",
+      "isLab": false
+    }
+  ]
+}
